@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=CodeHex083&project=Cardano-Decentralized-ROSCA-contract&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 ---
 ## ✅ Repository Name: `Cardano-Decentralized-ROSCA-contract`
 ## ✅ Link Info Proposal: `https://dualcore-team.gitbook.io/rosca-sc-f14`
